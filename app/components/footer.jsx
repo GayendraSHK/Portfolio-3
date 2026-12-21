@@ -20,7 +20,7 @@ function Footer() {
             </Link>
           </p>
           <p className="text-xs uppercase tracking-[0.18em] text-slate-500">
-            Full Stack Developer • IT Undergraduate
+            Full Stack Developer • IT Graduate
           </p>
         </div>
       </div>
